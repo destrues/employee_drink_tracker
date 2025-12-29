@@ -1,0 +1,106 @@
+==============================================================
+  EMPLOYEE DRINK TRACKER v0.1.0 - DISTRIBUTION INFO
+==============================================================
+
+PACKAGE DETAILS
+---------------
+Version:        0.1.0
+Release Date:   December 11, 2025
+Build Time:     9:19 PM
+Package Name:   EmployeeDrinkTracker_v0.1.0.zip
+Package Size:   42.47 MB (compressed)
+
+FILES INCLUDED
+--------------
+1. EmployeeDrinkTracker.exe (42.88 MB)
+   - Standalone Windows application
+   - No Python installation required
+   
+2. Employee_Drink_Tracker_User_Guide.pdf (13.7 KB)
+   - Complete user guide
+   - Step-by-step instructions
+   - Troubleshooting tips
+   
+3. README.txt (1.6 KB)
+   - Quick start guide
+   - System requirements
+   - Distribution instructions
+
+WHAT'S NEW IN v0.1
+------------------
+✅ Dark Mode UI - Modern, comfortable viewing
+✅ Sales Comparison View - Employee vs non-employee analysis
+✅ All Employees Option - View all employees at once
+✅ Employee % Column - Percentage breakdown
+
+SYSTEM REQUIREMENTS
+-------------------
+Operating System: Windows 10 or Windows 11 (64-bit)
+Installation:     None required
+Python:           Not required (included in executable)
+Disk Space:       ~45 MB
+
+DISTRIBUTION INSTRUCTIONS
+--------------------------
+1. Extract EmployeeDrinkTracker_v0.1.0.zip
+2. Copy all three files to desired location
+3. Double-click EmployeeDrinkTracker.exe to launch
+4. No installation or setup needed
+
+FIRST-TIME LAUNCH
+------------------
+Windows may show a security warning (normal for unsigned apps):
+1. Click "More info"
+2. Click "Run anyway"
+This only appears once.
+
+FEATURES
+--------
+- Import Square POS CSV exports
+- Three view modes:
+  * Employee View (individual or all employees)
+  * Consolidated View (employee aggregation)
+  * Sales Comparison (employee vs non-employee)
+- Date filtering
+- Excel export (.xlsx)
+- PDF export (professional reports)
+- Dark mode theme
+
+DATA REQUIREMENTS
+-----------------
+- Square POS CSV export files
+- Employee purchases tagged with "SEMP" prefix
+- Example: "SEMP John Doe"
+
+SUPPORT
+-------
+For assistance, contact your system administrator or
+the person who provided you with this application.
+
+==============================================================
+
+CHECKSUMS (Optional Verification)
+----------------------------------
+File: EmployeeDrinkTracker.exe
+Size: 44,957,779 bytes (42.88 MB)
+
+File: Employee_Drink_Tracker_User_Guide.pdf
+Size: 14,014 bytes (13.7 KB)
+
+File: README.txt
+Size: 1,676 bytes (1.6 KB)
+
+==============================================================
+
+UPGRADE FROM PREVIOUS VERSION
+------------------------------
+If you have an older version installed:
+1. Delete the old EmployeeDrinkTracker.exe
+2. Replace with new v0.1.0 version
+3. No data migration needed (loads CSV each time)
+4. Your CSV files are not affected
+
+==============================================================
+
+Version 0.1.0 | December 11, 2025
+Build Status: READY FOR DISTRIBUTION
